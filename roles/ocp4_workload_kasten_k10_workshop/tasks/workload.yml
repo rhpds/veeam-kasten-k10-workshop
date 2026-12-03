@@ -9,7 +9,7 @@
     install_operator_manage_namespaces:
     - "{{ ocp4_workload_kasten_k10_namespace }}"
     install_operator_channel: "{{ ocp4_workload_kasten_k10_channel }}"
-    install_operator_catalog: redhat-marketplace
+    install_operator_catalog: "{{ ocp4_workload_kasten_k10_catalog }}"
     install_operator_automatic_install_plan_approval: "{{ ocp4_workload_kasten_k10_automatic_install_plan_approval | default(true) }}"
     install_operator_starting_csv: "{{ ocp4_workload_kasten_k10_starting_csv }}"
     install_operator_catalogsource_setup: false
